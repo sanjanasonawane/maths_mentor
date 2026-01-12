@@ -1,0 +1,7 @@
+Common integrals:
+- ∫ x^n dx = x^(n+1)/(n+1) + C, n ≠ -1
+- ∫ 1/x dx = ln|x| + C
+- ∫ e^x dx = e^x + C
+- ∫ sin x dx = -cos x + C
+- Integration by parts: ∫ u dv = uv - ∫ v du
+- Definite integrals accumulate signed area; apply FTC: ∫_a^b f'(x) dx = f(b) - f(a)

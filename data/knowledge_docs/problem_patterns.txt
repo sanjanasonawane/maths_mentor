@@ -1,0 +1,6 @@
+Problem patterns and heuristics:
+- Word problems: identify knowns/unknowns, assign variables, write equations.
+- Systems of equations: prefer elimination when coefficients align; substitution otherwise.
+- Optimization: check endpoints and critical points (derivative zero/undefined).
+- Sequence questions: test arithmetic vs geometric by differences or ratios.
+- Probability counting: start with sample space size, then favorable outcomes; use combinations/permutations appropriately.

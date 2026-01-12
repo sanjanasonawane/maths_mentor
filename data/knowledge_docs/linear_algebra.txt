@@ -1,0 +1,7 @@
+Linear algebra identities:
+- Dot product: u·v = ||u|| ||v|| cos θ
+- Matrix multiplication: (AB)_{ij} = Σ_k A_{ik} B_{kj}
+- Determinant rules: det(AB) = det(A)det(B); det of triangular is product of diagonal
+- Invertibility: A invertible ⇔ det(A) ≠ 0 ⇔ full rank
+- Eigen equation: Av = λv; trace(A) = Σ λ_i, det(A) = Π λ_i
+- Projection of b onto unit u: proj_u(b) = (b·u)u

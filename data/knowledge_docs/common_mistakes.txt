@@ -1,0 +1,7 @@
+Common math mistakes to avoid:
+- Dropping absolute value after square root when solving quadratics
+- Forgetting to check extraneous roots introduced by squaring
+- Misusing distributive law over exponents: (a + b)^2 ≠ a^2 + b^2
+- Ignoring domain restrictions (log requires positive input, even root of negative real)
+- Assuming independence without evidence in probability problems
+- Losing negative signs when differentiating or integrating

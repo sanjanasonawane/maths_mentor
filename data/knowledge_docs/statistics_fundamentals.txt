@@ -1,0 +1,6 @@
+Statistics fundamentals:
+- Mean μ = (1/n) Σ x_i, variance σ^2 = (1/n) Σ (x_i - μ)^2
+- Sample variance uses (1/(n-1)) factor
+- Standard deviation is sqrt(variance); z-score = (x - μ)/σ
+- Law of large numbers: sample mean → expected value as n increases
+- Normal distribution: 68-95-99.7 rule for 1,2,3 standard deviations

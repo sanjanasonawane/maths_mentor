@@ -1,0 +1,6 @@
+Algebra basics and identities:
+- Distributive: a(b + c) = ab + ac
+- Factoring quadratics: x^2 + bx + c = 0 has roots [-b ± sqrt(b^2 - 4c)]/2
+- Completing square: x^2 + bx = (x + b/2)^2 - (b/2)^2
+- Binomial expansion: (a + b)^2 = a^2 + 2ab + b^2
+- Sum/product of roots: For ax^2 + bx + c, sum = -b/a, product = c/a

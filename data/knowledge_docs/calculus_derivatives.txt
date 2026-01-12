@@ -1,0 +1,8 @@
+Common derivatives:
+- d/dx (c) = 0
+- d/dx (x^n) = n x^(n-1)
+- d/dx (e^x) = e^x, d/dx (a^x) = a^x ln a
+- d/dx (ln x) = 1/x
+- Product rule: (fg)' = f'g + fg'
+- Chain rule: d/dx f(g(x)) = f'(g(x)) g'(x)
+- Trig: (sin x)' = cos x, (cos x)' = -sin x, (tan x)' = sec^2 x

@@ -1,0 +1,6 @@
+Probability rules:
+- P(A ∪ B) = P(A) + P(B) - P(A ∩ B)
+- For independent events, P(A ∩ B) = P(A)P(B)
+- Conditional: P(A|B) = P(A ∩ B) / P(B)
+- Bayes: P(A|B) = P(B|A)P(A) / P(B)
+- Expected value: E[X] = Σ x p(x); linearity holds even when variables are dependent

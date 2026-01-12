@@ -1,0 +1,6 @@
+Inequality tips:
+- When multiplying or dividing by a negative, flip the inequality sign.
+- AM-GM: For non-negative a,b, (a + b)/2 ≥ √(ab), equality when a = b.
+- Cauchy-Schwarz: (Σ a_i b_i)^2 ≤ (Σ a_i^2)(Σ b_i^2)
+- Triangle inequality: |a + b| ≤ |a| + |b|
+- Quadratic inequality: analyze sign of parabola using roots and leading coefficient.

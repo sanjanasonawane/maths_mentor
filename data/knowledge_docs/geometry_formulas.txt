@@ -1,0 +1,6 @@
+Geometry formulas:
+- Triangle area: (1/2) b h; Heron: √(s(s-a)(s-b)(s-c)) with s = (a+b+c)/2
+- Circle: area πr^2, circumference 2πr
+- Pythagorean: a^2 + b^2 = c^2 for right triangles
+- Distance between points (x1,y1) and (x2,y2): √((x2-x1)^2 + (y2-y1)^2)
+- Slope of line through two points: (y2 - y1) / (x2 - x1)
